@@ -1,3 +1,5 @@
+![Zakah Management](assets/logo_banner.png)
+
 # Zakah Management on ERPNext (AAOIFI FAS 39 and Shariah Standard 35)
 
 **Showcase.** A working yearly Zakah calculation for an Islamic bank, built on ERPNext (Frappe v16). The bank loads its
